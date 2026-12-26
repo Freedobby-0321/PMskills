@@ -50,7 +50,7 @@ Expand-Archive -Force pm-planner.zip "$HOME\.claude\skills"
 
 ## 확인
 
-새 대화에서 `동네 반찬가게 예약 앱 기획해줘`라고 말하거나, Claude Code에서 `/pm-planner`를 입력합니다.
+새 대화에서 `동네 반찬가게 예약 앱 기획해줘`라고 말하거나, Claude Code에서 `/pm-planner`를 입력합니다(플러그인으로 설치했다면 `/pm-planner:pm-planner`).
 
 ## 업데이트와 삭제
 
