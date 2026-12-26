@@ -31,3 +31,7 @@
 | [skill-creator](https://github.com/anthropics/skills) | 팀 양식·용어·금지 표현을 파일로 남겨 재사용 | 스킬 평가 도구 |
 
 원본 라이선스는 [THIRD_PARTY_LICENSES.txt](.claude/skills/pm-planner/THIRD_PARTY_LICENSES.txt)에 있습니다.
+
+## 라이선스
+
+[MIT](LICENSE). 참고한 프로젝트의 라이선스 고지는 [THIRD_PARTY_LICENSES.txt](.claude/skills/pm-planner/THIRD_PARTY_LICENSES.txt)에 있습니다.

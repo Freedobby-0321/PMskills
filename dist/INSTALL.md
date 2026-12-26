@@ -40,3 +40,7 @@ Expand-Archive -Force pm-planner.zip "$HOME\.claude\skills"
 ## 업데이트와 삭제
 
 업데이트는 새 파일을 같은 방법으로 다시 설치합니다. 삭제는 앱의 Skills 화면에서 지우거나 `.claude/skills/pm-planner` 폴더를 지웁니다.
+
+## 라이선스
+
+MIT. 압축 파일 안의 `LICENSE.txt`와 `THIRD_PARTY_LICENSES.txt`를 함께 유지해 주세요.
