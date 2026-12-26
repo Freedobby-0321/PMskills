@@ -1,0 +1,15 @@
+{
+  "name": "pmskills",
+  "owner": { "name": "WindowHyun" },
+  "description": "한국어 기획 스킬 pm-planner",
+  "plugins": [
+    {
+      "name": "pm-planner",
+      "description": "아이디어를 PRD·검증 계획·실행 계획으로 만들고 기획서의 허점을 점검하는 스킬",
+      "source": "./",
+      "strict": false,
+      "skills": ["./.claude/skills/pm-planner"],
+      "license": "MIT"
+    }
+  ]
+}

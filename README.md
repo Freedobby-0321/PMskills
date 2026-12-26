@@ -4,6 +4,19 @@
 
 ## 설치
 
+Claude Code에서는 저장소 주소로 바로 설치할 수 있습니다 (2.1.275 이상).
+
+```
+/plugin install pm-planner --marketplace WindowHyun/PMskills
+```
+
+이전 버전은 두 번에 나눠 입력합니다.
+
+```
+/plugin marketplace add https://github.com/WindowHyun/PMskills
+/plugin install pm-planner@pmskills
+```
+
 내려받아 설치하는 방법은 [dist/INSTALL.md](dist/INSTALL.md)에 있습니다. 스킬을 고친 뒤에는 `python3 scripts/build_dist.py`로 배포 파일을 다시 만듭니다.
 
 ## 사용
