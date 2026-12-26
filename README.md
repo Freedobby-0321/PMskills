@@ -2,6 +2,10 @@
 
 아이디어를 기획서로 만들고 점검하는 Claude 스킬 `pm-planner`가 들어 있습니다.
 
+## 설치
+
+내려받아 설치하는 방법은 [dist/INSTALL.md](dist/INSTALL.md)에 있습니다. 스킬을 고친 뒤에는 `python3 scripts/build_dist.py`로 배포 파일을 다시 만듭니다.
+
 ## 사용
 
 이 저장소에서 Claude Code를 열고 평소처럼 말하거나 `/pm-planner`를 입력합니다.
