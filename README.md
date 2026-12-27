@@ -7,13 +7,13 @@
 Claude Code에서는 저장소 주소로 바로 설치할 수 있습니다 (2.1.275 이상).
 
 ```
-/plugin install pm-planner --marketplace WindowHyun/PMskills
+/plugin install pm-planner --marketplace Freedobby-0321/PMskills
 ```
 
 이전 버전은 두 번에 나눠 입력합니다.
 
 ```
-/plugin marketplace add https://github.com/WindowHyun/PMskills
+/plugin marketplace add https://github.com/Freedobby-0321/PMskills
 /plugin install pm-planner@pmskills
 ```
 
